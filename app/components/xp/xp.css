@@ -54,7 +54,7 @@
 .xp-panels-copy { padding: 20px 4vw 20px 0; display: flex; flex-direction: column; }
 .xp-panels-copy h2 { margin: 25px 0 40px; }
 .xp-panel-list { margin-top: auto; }
-.xp-panel-list button { display: grid; grid-template-columns: 28px 1fr 24px; gap: 10px; width: 100%; text-align: left; border: 0; border-bottom: 1px solid var(--xp-line); background: none; padding: 18px 0; align-items: center; color: color-mix(in srgb, var(--xp-ink) 55%, var(--xp-paper)); transition: color .25s, border-color .25s; }
+.xp-panel-list button { display: grid; grid-template-columns: 28px 1fr 24px; gap: 10px; width: 100%; text-align: left; border: 0; border-bottom: 1px solid var(--xp-line); background: none; padding: 18px 0; align-items: center; color: color-mix(in srgb, var(--xp-ink) 78%, var(--xp-paper)); transition: color .25s, border-color .25s; }
 .xp-panel-list button.is-active { color: var(--xp-ink); border-color: var(--xp-ink); }
 .xp-panel-list button > span:nth-child(2) { font-family: var(--xp-serif); font-size: 32px; letter-spacing: -.045em; }
 .xp-panel-list .xp-step { font-family: var(--xp-mono); font-size: 10px; }
